@@ -8,7 +8,7 @@ Update this section when a phase starts or finishes.
 
 | Phase | Status |
 |---|---|
-| 0. Foundation | Not started |
+| 0. Foundation | In progress |
 | 1. Catalog & parties | Not started |
 | 2. Quote & bind | Not started |
 | 3. Mid-term changes | Not started |
@@ -20,7 +20,7 @@ Update this section when a phase starts or finishes.
 
 - [ ] Line of business: motor / home / health / life / travel (drives Phase 2 coverages and rating factors)
 - [ ] Identity provider for Phase 5: Keycloak / Entra ID / Okta / other
-- [ ] Company / package name to replace `demo_lab_1`
+- [x] Package name: `com.mohamedrks.insurancepolicyassistant` (decided 2026-12-07)
 - [ ] Single insurer or multi-tenant (several carriers/brands)
 
 ---
@@ -120,7 +120,7 @@ Any transition not shown above is invalid and must be rejected with a business e
 ## 6. Package Layout
 
 ```
-com.<company>.policyassistant
+com.mohamedrks.insurancepolicyassistant
 ├── product/        catalog, coverage definitions
 ├── party/          policy holders
 ├── quote/          quoting
