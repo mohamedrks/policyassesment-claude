@@ -23,9 +23,10 @@ The developer wants to understand and approve every change. Never implement seve
 3. **Implement only what was approved.** Keep the change small. No extra refactoring, features or files beyond the agreed scope. If something else needs changing, mention it and ask.
 4. **Verify.** Run `./gradlew build` (or the relevant tests) and report the real result.
 5. **Walk through the result.** Explain how the new code works, file by file, in plain language.
-6. **Record it.** Tick the task in `docs/tasks.md` and add a short note (decisions made, anything surprising). Then stop.
-7. If a task turns out too big to review in one sitting, propose splitting it before starting.
-8. If the developer says "guide me", do not edit files: explain each step and the code to write so they can type it themselves, then review what they wrote.
+6. **Leave changes uncommitted.** Tick the task in `docs/tasks.md` with a short note (decisions made, anything surprising), then stop. The developer reviews the diff in their editor and commits, or explicitly asks Claude to commit.
+7. **Branch per task.** Each task is done on its own branch (`feature/…`, `chore/…`, `bugfix/…`) created from an up-to-date `main`, and merged into `main` through a pull request.
+8. If a task turns out too big to review in one sitting, propose splitting it before starting.
+9. If the developer says "guide me", do not edit files: explain each step and the code to write so they can type it themselves, then review what they wrote.
 
 ## Stack
 
