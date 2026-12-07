@@ -1,4 +1,4 @@
-package com.example.demo_lab_1;
+package com.mohamedrks.insurancepolicyassistant;
 
 import org.springframework.boot.test.context.TestConfiguration;
 import org.springframework.boot.testcontainers.service.connection.ServiceConnection;

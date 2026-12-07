@@ -20,13 +20,12 @@ Small, reviewable steps to deliver `docs/plan.md`. Each task should be a change 
 - **Done when:** `git status` is clean and build output is not tracked.
 - **Notes:** Default branch is `main`. `bin/` is ignored because the VS Code Java extension compiles there. `.vscode/` fully ignored for now; un-ignore specific files later if the team wants shared settings. Git identity set globally on the dev machine.
 
-### [!] 0.2 Rename project and base package
-- **Blocked on:** company/package name decision (see plan → Open decisions).
-- **What:** Rename `demo_lab_1` → `policyassistant` in `settings.gradle`, `group` in `build.gradle`, base package, main class (`PolicyAssistantApplication`), test classes, `spring.application.name`.
+### [x] 0.2 Rename project and base package
+- **What:** Rename `demo_lab_1` → `insurancepolicyassistant` in `settings.gradle`, `group` in `build.gradle`, base package, main class (`InsurancePolicyAssistantApplication`), test classes, `spring.application.name`.
 - **Why:** The generated names leak into logs, metrics and packages; renaming later touches every file.
 - **How:** Move source folders, update `package` statements and imports, update `CLAUDE.md` base-package line.
-- **Done when:** `./gradlew build` passes and no file mentions `demo_lab_1`.
-- **Notes:**
+- **Done when:** `./gradlew build` passes and no source file mentions `demo_lab_1`.
+- **Notes:** Package `com.mohamedrks.insurancepolicyassistant`, group `com.mohamedrks`, project/app name `insurancepolicyassistant`. Files moved with `git mv` so history follows renames. Built on branch `chore/rename-package`. Jar is now `insurancepolicyassistant-0.0.1-SNAPSHOT.jar`.
 
 ### [ ] 0.3 Local PostgreSQL and datasource configuration
 - **What:** A `compose.yaml` with PostgreSQL for local development; datasource settings read from environment variables.

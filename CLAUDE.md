@@ -33,7 +33,7 @@ The developer wants to understand and approve every change. Never implement seve
 - Spring Web MVC, Spring Data JPA, Bean Validation, Actuator
 - PostgreSQL with Flyway migrations
 - Tests: JUnit 5, Spring Boot Test, Testcontainers (PostgreSQL)
-- Base package: `com.example.demo_lab_1` (to be renamed; do not create new top-level packages elsewhere)
+- Base package: `com.mohamedrks.insurancepolicyassistant` (do not create new top-level packages elsewhere)
 
 ## Commands
 
@@ -51,7 +51,7 @@ Run `./gradlew build` before declaring any task done. Do not mark work complete 
 Package by feature, layered inside each feature:
 
 ```
-com.example.demo_lab_1
+com.mohamedrks.insurancepolicyassistant
 ├── policy/
 │   ├── PolicyController.java     # REST layer: HTTP mapping, validation, DTO <-> service
 │   ├── PolicyService.java        # business logic, transactions
